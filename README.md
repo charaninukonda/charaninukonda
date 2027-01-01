@@ -1,4 +1,4 @@
-![Datta Sai Sri Charan Inukonda](charan-github-banner.jpg)
+![Datta Sai Sri Charan Inukonda](charan-github-banner-hd.jpg)
 
 # Hi, I am Datta Sai Sri Charan Inukonda
 
