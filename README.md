@@ -1,16 +1,22 @@
-## Hi there 👋
+![Datta Sai Sri Charan Inukonda](charan-github-banner.jpg)
 
-<!--
-**charaninukonda/charaninukonda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I am Datta Sai Sri Charan Inukonda
 
-Here are some ideas to get you started:
+First-year B.Tech student in Electronics & Instrumentation Engineering at the National Institute of Technology, Silchar. I am building my foundation in electronics, instrumentation, embedded systems and IoT, alongside programming.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently learning
+
+- Embedded Systems and IoT fundamentals
+- Python, C and Java
+- Git and GitHub
+
+## Education
+
+- B.Tech, Electronics & Instrumentation Engineering, NIT Silchar (2026–2030)
+- Intermediate MPC, Venkateswara Junior College, Katheru — 977/1000
+- SSC, Tirumala Proactive (EM) High School, Katheru — 583/600
+
+## Connect
+
+- LinkedIn: https://www.linkedin.com/in/datta-sai-sri-charan-inukonda/
+- Email: charaninukonda4@gmail.com
